@@ -23,7 +23,7 @@ vision2mqtt = "vision2mqtt.app:main"
 
 [project.optional-dependencies]
 ultralytics = [
-    "ultralytics>=8.4.216",
+    "ultralytics>=8.4.220",
 ]
 dev = [
     # linting/formatting
